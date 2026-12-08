@@ -18,7 +18,7 @@ The dashboard was developed using Microsoft Power BI to explore historical oil p
 
 ## Dashboard Preview
 
-![Global Oil Production Analysis Dashboard](Global-Oil-Production-Dashboard.png)
+![Global Oil Production Analysis Dashboard](Global_Oil_Production_Dashboard.png)
 
 ## Project Files
 This repository contains:
